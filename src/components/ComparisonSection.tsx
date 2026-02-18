@@ -39,8 +39,7 @@ const ComparisonSection = () => {
     { name: "Botão WhatsApp", basic: true, standard: true, premium: true },
     { name: "Galeria de imagens", basic: false, standard: true, premium: true },
     { name: "Seção de depoimentos", basic: false, standard: true, premium: true },
-    { name: "Galeria antes/depois", basic: false, standard: false, premium: true },
-    { name: "Formulário avançado", basic: false, standard: false, premium: true },
+    { name: "Formulário contato", basic: false, standard: false, premium: true },
   ];
 
   return (

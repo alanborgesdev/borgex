@@ -40,7 +40,7 @@ export const COMPANY_INFO = {
     fullName: "BORGEX - Engenharia de Conversão",
     tagline: "Engenharia de Conversão",
     description:
-        "Desenvolvedor em criação de landing pages profissionais que convertem visitantes em clientes.",
+        "Landing Pages estratégicas para profissionais e negócios locais que querem vender mais",
     foundedYear: 2024,
     logo: "/logo.png",
 } as const;

@@ -35,23 +35,21 @@ const HeroSection = () => {
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8 opacity-0 animate-fade-in-up">
                         <Sparkles size={16} className="text-primary" aria-hidden="true" />
                         <span className="text-sm font-medium text-primary">
-                            Desenvolvedor de Landing Pages
+                            Landing Pages Estratégicas
                         </span>
                     </div>
 
                     {/* Title */}
                     <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight opacity-0 animate-fade-in-up animation-delay-100">
-                        Criação de{" "}
+                        {/* Criação de{" "} */}
                         <span className="text-gradient-gold">Landing Pages</span>
                         <br />
-                        Profissionais
+                        que Geram Mais Vendas
                     </h1>
 
                     {/* Subtitle */}
                     <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 opacity-0 animate-fade-in-up animation-delay-200">
-                        Transforme visitantes em clientes com páginas de alta
-                        conversão. Design moderno, otimizadas para resultados e
-                        entrega rápida.
+                        Transforme visitantes em clientes com páginas rápidas, persuasivas e focadas em conversão.
                     </p>
 
                     {/* CTA Buttons */}

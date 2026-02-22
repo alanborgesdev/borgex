@@ -1,11 +1,11 @@
-@import '@fontsource/playfair-display/400.css';
-@import '@fontsource/playfair-display/600.css';
-@import '@fontsource/playfair-display/700.css';
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/600.css";
+@import "@fontsource/playfair-display/700.css";
 
-@import '@fontsource/inter/300.css';
-@import '@fontsource/inter/400.css';
-@import '@fontsource/inter/500.css';
-@import '@fontsource/inter/600.css';
+@import "@fontsource/inter/300.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
 
 @tailwind base;
 @tailwind components;
@@ -65,8 +65,8 @@
         --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.2);
 
         /* Fonts */
-        --font-display: 'Playfair Display', serif;
-        --font-body: 'Inter', sans-serif;
+        --font-display: "Playfair Display", serif;
+        --font-body: "Inter", sans-serif;
 
         --sidebar-background: 200 55% 14%;
         --sidebar-foreground: 0 0% 98%;
@@ -86,11 +86,13 @@
 
     html {
         scroll-behavior: smooth;
+        overflow-x: hidden;
     }
 
     body {
         @apply bg-background text-foreground;
         font-family: var(--font-body);
+        overflow-x: hidden;
     }
 
     h1,
@@ -155,11 +157,15 @@
     }
 
     .border-gradient::before {
-        content: '';
+        content: "";
         @apply absolute inset-0 rounded-lg p-[1px];
         background: var(--gradient-gold);
-        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask:
+            linear-gradient(#fff 0 0) content-box,
+            linear-gradient(#fff 0 0);
+        mask:
+            linear-gradient(#fff 0 0) content-box,
+            linear-gradient(#fff 0 0);
         -webkit-mask-composite: xor;
         mask-composite: exclude;
     }

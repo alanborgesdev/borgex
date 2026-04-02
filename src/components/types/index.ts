@@ -19,7 +19,6 @@ export type PlanTier = 'basic' | 'standard' | 'premium';
 export interface Plan {
     id: PlanTier;
     name: string;
-    subtitle: string;
     description: string;
     style: PlanStyle;
     features: string[];

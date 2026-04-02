@@ -19,7 +19,6 @@ const PlansSection = () => {
         {
             id: "basic",
             name: "Básico",
-            subtitle: "Estilo BarberPro",
             description:
                 "Ideal para profissionais autônomos que precisam começar com presença online profissional.",
             style: "dark",
@@ -38,7 +37,6 @@ const PlansSection = () => {
         {
             id: "standard",
             name: "Standard",
-            subtitle: "Estilo Brow Designer",
             description:
                 "Ideal para pequenos negócios que querem mais autoridade e apresentação profissional.",
             style: "feminine",
@@ -58,7 +56,6 @@ const PlansSection = () => {
         {
             id: "premium",
             name: "Premium",
-            subtitle: "Estilo Clínica Dental",
             description:
                 "Ideal para empresas que desejam máxima performance e estrutura completa.",
             style: "professional",
@@ -117,12 +114,7 @@ const PlansSection = () => {
                             </div>
                         )}
 
-                        <CardHeader className="pb-4">
-                            <div className="mb-2">
-                                <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">
-                                    {plan.subtitle}
-                                </span>
-                            </div>
+                        <CardHeader className="pb-4 pt-4">
                             <CardTitle className="text-2xl">
                                 {plan.name}
                             </CardTitle>

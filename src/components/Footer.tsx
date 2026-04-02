@@ -9,7 +9,7 @@ const Footer = () => {
     const quickLinks = [
         { href: `#${SECTION_IDS.about}`, label: "Sobre" },
         { href: `#${SECTION_IDS.plans}`, label: "Planos" },
-        { href: `#${SECTION_IDS.models}`, label: "Modelos" },
+        { href: `#${SECTION_IDS.models}`, label: "Portfólio" },
         { href: `#${SECTION_IDS.contact}`, label: "Contato" },
     ];
 

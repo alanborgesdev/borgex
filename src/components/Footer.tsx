@@ -7,9 +7,10 @@ const Footer = () => {
     const currentYear = new Date().getFullYear();
 
     const quickLinks = [
-        { href: `#${SECTION_IDS.about}`, label: "Sobre" },
-        { href: `#${SECTION_IDS.plans}`, label: "Planos" },
+        { href: `#${SECTION_IDS.services}`, label: "Serviços" },
         { href: `#${SECTION_IDS.models}`, label: "Portfólio" },
+        { href: `#${SECTION_IDS.process}`, label: "Como Funciona" },
+        { href: `#${SECTION_IDS.aboutMe}`, label: "Quem Sou" },
         { href: `#${SECTION_IDS.contact}`, label: "Contato" },
     ];
 

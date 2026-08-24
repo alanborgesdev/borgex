@@ -1,8 +1,10 @@
 // components/Header.tsx
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import { SECTION_IDS } from "@/components/config/constants";
 import { COMPANY_INFO } from "@/components/config/contacts";
+import { Button } from "@/components/ui/button";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 interface HeaderProps {
   scrolled: boolean;
@@ -12,10 +14,10 @@ const Header = ({ scrolled }: HeaderProps) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { href: `#${SECTION_IDS.about}`, label: "Sobre" },
-    { href: `#${SECTION_IDS.plans}`, label: "Planos" },
+    { href: `#${SECTION_IDS.services}`, label: "Serviços" },
     { href: `#${SECTION_IDS.models}`, label: "Portfólio" },
-    { href: `#${SECTION_IDS.process}`, label: "Metodologia" },
+    { href: `#${SECTION_IDS.process}`, label: "Como Funciona" },
+    { href: `#${SECTION_IDS.aboutMe}`, label: "Quem Sou" },
     { href: `#${SECTION_IDS.contact}`, label: "Contato" },
   ];
 
@@ -44,9 +46,9 @@ const Header = ({ scrolled }: HeaderProps) => {
         {/* ===== Desktop Navigation (CENTRALIZADO) ===== */}
         <nav
           className="
-            hidden md:flex
+            hidden lg:flex
             absolute left-1/2 -translate-x-1/2
-            items-center gap-8
+            items-center gap-7
           "
           aria-label="Navegação principal"
         >
@@ -67,10 +69,25 @@ const Header = ({ scrolled }: HeaderProps) => {
           ))}
         </nav>
 
+        {/* ===== Desktop CTA WhatsApp (direita) ===== */}
+        <div className="hidden md:flex items-center gap-4 z-10">
+          <Button variant="whatsapp" size="sm" asChild className="gap-2 shadow-md">
+            <a
+              href={getWhatsAppUrl("Olá! Gostaria de conversar sobre soluções para o meu negócio.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Falar no WhatsApp"
+            >
+              <MessageCircle size={16} />
+              <span>Falar no WhatsApp</span>
+            </a>
+          </Button>
+        </div>
+
         {/* ===== Mobile Menu Button (direita) ===== */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden p-2 text-foreground focus:outline-none z-10"
+          className="lg:hidden p-2 text-foreground focus:outline-none z-10"
           aria-label="Menu"
           aria-expanded={isOpen}
           aria-controls="mobile-menu"
@@ -83,7 +100,7 @@ const Header = ({ scrolled }: HeaderProps) => {
           <div
             id="mobile-menu"
             className="
-              absolute top-full left-0 right-0 mt-2 md:hidden
+              absolute top-full left-0 right-0 mt-2 lg:hidden
               bg-muted
               border border-border/50
               rounded-xl shadow-2xl
@@ -101,7 +118,7 @@ const Header = ({ scrolled }: HeaderProps) => {
                   href={item.href}
                   onClick={() => setIsOpen(false)}
                   className="
-                    text-xl
+                    text-lg
                     font-display font-semibold tracking-wide
                     text-foreground hover:text-primary
                     transition-colors py-3
@@ -111,6 +128,19 @@ const Header = ({ scrolled }: HeaderProps) => {
                   {item.label}
                 </a>
               ))}
+              <div className="pt-4">
+                <Button variant="whatsapp" size="lg" asChild className="w-full gap-2">
+                  <a
+                    href={getWhatsAppUrl("Olá! Gostaria de conversar sobre soluções para o meu negócio.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    <MessageCircle size={18} />
+                    Falar no WhatsApp
+                  </a>
+                </Button>
+              </div>
             </nav>
           </div>
         )}
@@ -120,3 +150,4 @@ const Header = ({ scrolled }: HeaderProps) => {
 };
 
 export default Header;
+

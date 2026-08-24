@@ -51,6 +51,7 @@ export interface GalleryModel {
     description: string;
     style: PlanStyle;
     url?: string;
+    category?: string;
 }
 
 /**
@@ -62,16 +63,6 @@ export interface ProcessStep {
     description: string;
 }
 
-/**
- * Testimonial types
- */
-export interface Testimonial {
-    name: string;
-    role: string;
-    content: string;
-    rating: number;
-    avatar?: string;
-}
 
 /**
  * Section props types

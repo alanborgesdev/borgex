@@ -2,6 +2,7 @@ import { SECTION_IDS } from "@/components/config/constants";
 import { Section } from "@/components/layout/Section";
 import type { GalleryModel } from "@/components/types";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ExternalLink, MessageCircle } from "lucide-react";
 
@@ -42,7 +43,7 @@ const GallerySection = () => {
                 "Clínica profissional com estrutura completa, visual premium e foco em autoridade.",
             style: "professional",
             url: "https://model-cosmetic-dentistry.vercel.app/",
-            category: "Projeto Real",
+            category: "Modelo",
             tags: ["saúde", "odontologia"],
         },
     ];
@@ -52,7 +53,7 @@ const GallerySection = () => {
             id={SECTION_IDS.models}
             badge="Portfólio"
             title={<span className="text-gradient-gold">Projetos</span>}
-            description="Uma seleção de projetos reais e modelos de alta conversão desenvolvidos para nossos clientes"
+            description="Uma seleção de modelos de alta conversão que mostram o tipo de trabalho que posso criar para o seu negócio"
         >
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
                 {items.map((item) => (
@@ -61,13 +62,25 @@ const GallerySection = () => {
                         className="group flex flex-col overflow-hidden rounded-xl bg-card border border-border/50 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-gold"
                     >
                         {/* Imagem */}
-                        <div className="aspect-video overflow-hidden">
+                        <div className="relative aspect-video overflow-hidden">
                             <img
                                 src={item.image}
                                 alt={item.title}
                                 loading="lazy"
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                             />
+                            <div className="absolute top-3 left-3 z-10">
+                                <Badge
+                                    variant={item.category === "Projeto Real" ? "default" : "secondary"}
+                                    className={
+                                        item.category === "Projeto Real"
+                                            ? "shadow-gold/30 font-semibold"
+                                            : "bg-background/80 backdrop-blur-md border border-border/60 text-foreground font-semibold"
+                                    }
+                                >
+                                    {item.category}
+                                </Badge>
+                            </div>
                         </div>
 
                         {/* Conteúdo */}

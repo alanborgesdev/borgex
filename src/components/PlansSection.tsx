@@ -169,9 +169,9 @@ const PlansSection = () => {
                                     href={getWhatsAppUrlForPlan(plan.name)}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    aria-label={`Solicitar orçamento para plano ${plan.name}`}
+                                    aria-label={`Falar no WhatsApp sobre o plano ${plan.name}`}
                                 >
-                                    Solicitar Orçamento
+                                    Falar no WhatsApp
                                 </a>
                             </Button>
                         </CardFooter>

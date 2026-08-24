@@ -1,11 +1,5 @@
 // components/ProcessSection.tsx
-import {
-    MessageSquare,
-    Palette,
-    LayoutGrid,
-    Smartphone,
-    CheckCircle,
-} from "lucide-react";
+import { MessageSquareText, FileCheck, Rocket } from "lucide-react";
 import { Section } from "@/components/layout/Section";
 import { FeatureGrid } from "@/components/ui/feature-card";
 import { SECTION_IDS } from "@/components/config/constants";
@@ -13,34 +7,22 @@ import { SECTION_IDS } from "@/components/config/constants";
 const ProcessSection = () => {
     const steps = [
         {
-            icon: MessageSquare,
-            title: "Briefing Rápido",
+            icon: MessageSquareText,
+            title: "Você me chama no WhatsApp",
             description:
-                "Entendo o objetivo do cliente e o que a landing page precisa comunicar.",
+                "A gente conversa sobre o seu negócio e onde dá pra ganhar mais cliente. Sem termo técnico.",
         },
         {
-            icon: Palette,
-            title: "Criação do Layout",
+            icon: FileCheck,
+            title: "Eu monto a proposta",
             description:
-                "Desenvolvo um design moderno, alinhado à identidade visual e ao público-alvo.",
+                "Mostro o que faz sentido pro seu momento e combino um valor especial pro primeiro trabalho.",
         },
         {
-            icon: LayoutGrid,
-            title: "Estrutura da Página",
+            icon: Rocket,
+            title: "Entrego e acompanho",
             description:
-                "Organizo as seções estrategicamente para gerar clareza e conversão.",
-        },
-        {
-            icon: Smartphone,
-            title: "Implementação Responsiva",
-            description:
-                "Construo a landing page com qualidade, velocidade e compatibilidade em todos os dispositivos.",
-        },
-        {
-            icon: CheckCircle,
-            title: "Ajustes e Entrega Final",
-            description:
-                "Faço revisões necessárias até a página estar perfeita para publicação.",
+                "Coloco no ar e fico por perto pra ajustar o que precisar. Você não fica sozinho depois.",
         },
     ];
 
@@ -48,16 +30,16 @@ const ProcessSection = () => {
         <Section
             id={SECTION_IDS.process}
             variant="secondary"
-            badge="Metodologia"
+            badge="Como Funciona"
             title={
                 <>
-                    Meu Processo de{" "}
-                    <span className="text-gradient-gold">Criação</span>
+                    Simples, do primeiro contato até a{" "}
+                    <span className="text-gradient-gold">entrega</span>
                 </>
             }
-            description="Um método claro e eficiente para entregar landing pages profissionais e focadas em conversão."
+            description="Um processo direto, transparente e sem burocracia para você focar no que importa: seu negócio."
         >
-            <FeatureGrid features={steps} columns={5} showConnectors={true} />
+            <FeatureGrid features={steps} columns={3} variant="numbered" showConnectors={true} />
         </Section>
     );
 };

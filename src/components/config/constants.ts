@@ -59,10 +59,14 @@ export const ROUTES = {
  * IDs de seções para navegação
  */
 export const SECTION_IDS = {
+    hero: 'inicio',
+    problem: 'problema',
+    services: 'servicos',
+    models: 'portfolio',
+    process: 'como-funciona',
+    aboutMe: 'quem-sou',
+    contact: 'contato',
+    // IDs legados para compatibilidade
     about: 'sobre',
     plans: 'planos',
-    models: 'modelos',
-    testimonials: 'depoimentos',
-    process: 'processo',
-    contact: 'contato',
 } as const;

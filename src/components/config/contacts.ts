@@ -38,9 +38,11 @@ export const CONTACTS = {
 export const COMPANY_INFO = {
     name: "BORGEX",
     fullName: "BORGEX - Engenharia de Conversão",
+    founder: "Alan Borges",
+    city: "Sorocaba - SP",
     tagline: "Engenharia de Conversão",
     description:
-        "Landing Pages estratégicas para profissionais e negócios locais que querem vender mais",
+        "Sites, sistemas e agentes de IA estratégicos para o seu negócio vender mais e construir autoridade online",
     foundedYear: 2024,
     logo: "/logo.png",
 } as const;

@@ -6,6 +6,7 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import LoadingFallback from '@/components/LoadingFallback';
+import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { createQueryClient } from '@/components/config/query-client.config';
 import { ROUTES } from '@/components/config/constants';
 
@@ -28,6 +29,7 @@ const App = () => (
                             <Route path={ROUTES.notFound} element={<NotFound />} />
                         </Routes>
                     </Suspense>
+                    <FloatingWhatsApp />
                 </BrowserRouter>
             </TooltipProvider>
         </QueryClientProvider>

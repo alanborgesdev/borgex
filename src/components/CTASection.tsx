@@ -21,13 +21,13 @@ const CTASection = () => {
                     </span>
 
                     <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                        Pronto para criar sua{" "}
-                        <span className="text-gradient-gold">landing page</span>?
+                        Pronto para fazer o digital{" "}
+                        <span className="text-gradient-gold">trabalhar por você</span>?
                     </h2>
 
                     <p className="text-lg text-muted-foreground mb-10 max-w-xl mx-auto">
-                        Entre em contato agora e transforme sua presença online.
-                        Respondo em até 24 horas com uma proposta personalizada.
+                        Entre em contato agora e vamos conversar sobre a melhor solução para o seu negócio.
+                        Respondo rápido com uma proposta personalizada.
                     </p>
 
                     {/* CTA único */}

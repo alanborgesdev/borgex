@@ -171,11 +171,11 @@ const ComparisonSection = () => {
               href={getWhatsAppUrlForPlan("Landing Page")}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Solicitar orçamento pelo WhatsApp"
+              aria-label="Falar no WhatsApp sobre criação de landing page"
               className="gap-2"
             >
               <MessageCircle size={18} />
-              Solicitar Orçamento
+              Falar no WhatsApp
             </a>
           </Button>
         </div>

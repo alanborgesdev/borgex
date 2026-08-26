@@ -8,7 +8,7 @@ export const CONTACTS = {
     whatsapp: {
         number: import.meta.env.VITE_WHATSAPP_NUMBER || "+5515991182095",
         defaultMessage:
-            "Olá! Gostaria de saber mais sobre os serviços de landing page.",
+            "Olá! Gostaria de saber mais sobre as soluções digitais da BORGEX.",
     },
 
     email: {
@@ -42,7 +42,7 @@ export const COMPANY_INFO = {
     city: "Sorocaba - SP",
     tagline: "Engenharia de Conversão",
     description:
-        "Sites, sistemas e agentes de IA estratégicos para o seu negócio vender mais e construir autoridade online",
+        "Sites, agentes de WhatsApp e sistemas sob medida para negócios que querem vender mais.",
     foundedYear: 2024,
     logo: "/logo.png",
 } as const;

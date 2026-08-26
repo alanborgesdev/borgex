@@ -44,8 +44,8 @@ const AboutSection = () => {
                     <span className="text-gradient-gold">BORGEX</span>?
                 </>
             }
-            description="Desenvolvo landing pages estratégicas para transformar visitantes em clientes, com foco em clareza, persuasão e conversão.
-Mais do que design, entrego uma ferramenta digital pensada para gerar crescimento real para o seu negócio."
+            description="Desenvolvo soluções digitais estratégicas para transformar visitantes em clientes, com foco em clareza, persuasão e conversão.
+Mais do que design, entrego ferramentas digitais pensadas para gerar crescimento real para o seu negócio."
         >
             <FeatureGrid features={features} columns={4} />
 
@@ -56,8 +56,8 @@ Mais do que design, entrego uma ferramenta digital pensada para gerar cresciment
                 </h3>
 
                 <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-                    Vamos conversar sobre sua landing page e encontrar a melhor
-                    solução para o seu negócio.
+                    Vamos conversar sobre o seu negócio e encontrar a melhor
+                    solução para você.
                 </p>
 
                 <Button variant="whatsapp" size="lg" asChild>

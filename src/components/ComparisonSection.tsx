@@ -162,16 +162,16 @@ const ComparisonSection = () => {
           </h3>
 
           <p className="text-sm text-muted-foreground mb-6 max-w-xs mx-auto">
-            Fale comigo agora e receba uma proposta personalizada para sua
-            landing page.
+            Fale comigo agora e receba uma proposta personalizada para o seu
+            negócio.
           </p>
 
           <Button variant="whatsapp" size="lg" asChild>
             <a
-              href={getWhatsAppUrlForPlan("Landing Page")}
+              href={getWhatsAppUrlForPlan("Personalizado")}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Falar no WhatsApp sobre criação de landing page"
+              aria-label="Falar no WhatsApp sobre soluções para o seu negócio"
               className="gap-2"
             >
               <MessageCircle size={18} />

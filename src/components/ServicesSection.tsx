@@ -1,5 +1,12 @@
 // components/ServicesSection.tsx
-import { Globe, Bot, Cpu, ArrowRight, MessageCircle, Check } from "lucide-react";
+import {
+    Globe,
+    Bot,
+    Cpu,
+    ArrowRight,
+    MessageCircle,
+    Check,
+} from "lucide-react";
 import { SECTION_IDS } from "@/components/config/constants";
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/button";
@@ -7,6 +14,20 @@ import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 const ServicesSection = () => {
     const services = [
+        {
+            icon: Bot,
+            title: "Agente no WhatsApp",
+            badge: "Automação & IA",
+            description:
+                "Inteligência artificial personalizada para o seu WhatsApp que responde clientes em segundos, tira dúvidas frequentes, qualifica interessados e fecha agendamentos dia e noite.",
+            features: [
+                "Atendimento automático 24 horas por dia",
+                "Respostas no tom e na linguagem da sua marca",
+                "Agendamento direto e captação de contatos",
+            ],
+            whatsappMessage:
+                "Olá! Tenho interesse no Agente de IA para WhatsApp para o meu negócio.",
+        },
         {
             icon: Globe,
             title: "Site ou página que vende",
@@ -19,20 +40,8 @@ const ServicesSection = () => {
                 "100% responsivo para celulares e computadores",
                 "Estrutura rápida e otimizada para o Google",
             ],
-            whatsappMessage: "Olá! Gostaria de criar um site ou landing page que vende para o meu negócio.",
-        },
-        {
-            icon: Bot,
-            title: "Agente no WhatsApp",
-            badge: "Automação & IA",
-            description:
-                "Inteligência artificial personalizada para o seu WhatsApp que responde clientes em segundos, tira dúvidas frequentes, qualifica interessados e fecha agendamentos dia e noite.",
-            features: [
-                "Atendimento automático 24 horas por dia",
-                "Respostas no tom e na linguagem da sua marca",
-                "Agendamento direto e captação de contatos",
-            ],
-            whatsappMessage: "Olá! Tenho interesse no Agente de IA para WhatsApp para o meu negócio.",
+            whatsappMessage:
+                "Olá! Gostaria de criar um site ou landing page que vende para o meu negócio.",
         },
         {
             icon: Cpu,
@@ -45,7 +54,8 @@ const ServicesSection = () => {
                 "Elimina processos manuais e perdas de tempo",
                 "Interface simples e fácil de usar no dia a dia",
             ],
-            whatsappMessage: "Olá! Gostaria de saber mais sobre um sistema sob medida para o meu negócio.",
+            whatsappMessage:
+                "Olá! Gostaria de saber mais sobre um sistema sob medida para o meu negócio.",
         },
     ];
 
@@ -56,7 +66,8 @@ const ServicesSection = () => {
             title={
                 <>
                     Três formas de trazer mais{" "}
-                    <span className="text-gradient-gold">resultado</span> pro seu negócio
+                    <span className="text-gradient-gold">resultado</span> pro
+                    seu negócio
                 </>
             }
             description="Soluções práticas e estratégicas para destravar suas vendas e modernizar o seu atendimento."
@@ -101,9 +112,15 @@ const ServicesSection = () => {
 
                                 <ul className="space-y-2.5 mb-8 border-t border-border/40 pt-4">
                                     {service.features.map((feat) => (
-                                        <li key={feat} className="flex items-start gap-2.5 text-xs sm:text-sm text-foreground/90 font-medium">
+                                        <li
+                                            key={feat}
+                                            className="flex items-start gap-2.5 text-xs sm:text-sm text-foreground/90 font-medium"
+                                        >
                                             <div className="w-4 h-4 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0 mt-0.5">
-                                                <Check size={11} className="stroke-[3]" />
+                                                <Check
+                                                    size={11}
+                                                    className="stroke-[3]"
+                                                />
                                             </div>
                                             <span>{feat}</span>
                                         </li>
@@ -112,12 +129,16 @@ const ServicesSection = () => {
                             </div>
 
                             <Button
-                                variant={service.highlight ? "hero" : "gold-outline"}
+                                variant={
+                                    service.highlight ? "hero" : "gold-outline"
+                                }
                                 className="w-full gap-2"
                                 asChild
                             >
                                 <a
-                                    href={getWhatsAppUrl(service.whatsappMessage)}
+                                    href={getWhatsAppUrl(
+                                        service.whatsappMessage,
+                                    )}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label={`Falar no WhatsApp sobre ${service.title}`}

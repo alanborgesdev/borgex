@@ -6,7 +6,7 @@
  */
 export const CONTACTS = {
     whatsapp: {
-        number: import.meta.env.VITE_WHATSAPP_NUMBER || "+5515991182095",
+        number: import.meta.env.VITE_WHATSAPP_NUMBER || "5515991182095",
         defaultMessage:
             "Olá! Gostaria de saber mais sobre as soluções digitais da BORGEX.",
     },

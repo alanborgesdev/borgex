@@ -11,6 +11,7 @@ const ServicesSection = () => {
             icon: Globe,
             title: "Site ou página que vende",
             badge: "Presença & Conversão",
+            highlight: true,
             description:
                 "Desenvolvimento de landing pages e sites profissionais projetados para transformar visitantes em clientes reais, com foco em clareza, alta velocidade e autoridade.",
             features: [
@@ -24,7 +25,6 @@ const ServicesSection = () => {
             icon: Bot,
             title: "Agente no WhatsApp",
             badge: "Automação & IA",
-            highlight: true,
             description:
                 "Inteligência artificial personalizada para o seu WhatsApp que responde clientes em segundos, tira dúvidas frequentes, qualifica interessados e fecha agendamentos dia e noite.",
             features: [
@@ -76,7 +76,7 @@ const ServicesSection = () => {
                             {service.highlight && (
                                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
                                     <span className="px-3.5 py-1 rounded-full bg-gradient-gold text-primary-foreground text-xs font-bold shadow uppercase tracking-wide">
-                                        Mais Procurado
+                                        Destaque
                                     </span>
                                 </div>
                             )}
